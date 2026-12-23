@@ -1,0 +1,22 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Natural Alho</title>
+<meta name="claude:search" content="Página de vendas da Natural Alho, alho triturado em pote. O vídeo enche o pote conforme a rolagem, e o cliente escolhe um dos três tamanhos e pede pelo WhatsApp.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<section id="filme"><div class="palco"><canvas width="368" height="496" role="img" aria-label="Alho triturado enchendo o pote"></canvas>
+<div class="topo" id="topo"><h1>Alho triturado, pronto para usar</h1><p>Role para encher o pote</p></div>
+<div class="fim" id="fim"><p>100% natural. Sem descascar, sem cheiro na mão.</p><a class="btn" href="#potes">Escolher meu pote</a></div></div></section>
+<section id="potes"><h2>Qual pote vai para a sua cozinha?</h2><p>Toque em um pote para escolher.</p>
+<div class="fila">
+<button class="pote" data-t="p" data-n="Pequeno"><img src="img/pequeno.webp" alt="Pote pequeno"><b>Pequeno</b></button>
+<button class="pote" data-t="m" data-n="Médio"><img src="img/medio.webp" alt="Pote médio"><b>Médio</b></button>
+<button class="pote" data-t="g" data-n="Grande"><img src="img/grande.webp" alt="Pote grande"><b>Grande</b></button>
+</div></section>
+<section id="compra"><div class="caixa"><img src="img/logo.webp" alt="Natural Alho" style="width:150px;margin:auto"><h2>Faça seu pedido</h2>
+<label>Tamanho<select id="tam"><option>Pequeno</option><option selected>Médio</option><option>Grande</option></select></label>
+<label>Quantidade<input id="qtd" type="number" min="1" value="1" inputmode="numeric"></label>
+<label>Seu nome<input id="nome" autocomplete="name"></label>
+<label>Endereço de entrega<input id="end" autocomplete="street-address"></label>
+<a class="btn" id="zap" target="_blank" rel="noopener" style="text-align:center">Pedir pelo WhatsApp</a></div></section>
+<footer>Natural Alho · WhatsApp 11 94756-6884</footer>
+<script src="script.js"></script></body></html>
